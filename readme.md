@@ -1,78 +1,33 @@
 <div align="center">
 
-# Samuel Afonso
+<h1><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="40" height="40" alt="Olá" align="absmiddle" /> Olá! Eu sou Samuel Afonso</h1>
 
-**Estudante de Engenharia de Dados | Desenvolvedor Web**
+<h3>Engenheiro de Dados Júnior | Rumo a Machine Learning</h3>
 
-Construo projetos para transformar dados em informação e desenvolver aplicações web funcionais.
-
-[LinkedIn](https://www.linkedin.com/in/samuelafonso99/) · [E-mail](mailto:samuelafonso2026@gmail.com) · [Repositórios](https://github.com/samuelafonsoDev?tab=repositories)
 
 </div>
 
 ---
 
-## Perfil
+<b>Sobre mim</b>
 
-Sou estudante de Engenharia de Dados, com interesse em coleta, transformação e armazenamento de dados, além de desenvolvimento de aplicações web. Tenho praticado esses temas por meio de projetos próprios e estou a consolidar fundamentos de Python, SQL e tecnologias web.
+Sou Engenheiro de Dados júnior, com foco na recolha, transformação e armazenamento de dados. Trabalho com Python e SQL para construir pipelines ETL, integrar APIs REST e organizar dados em bases relacionais como PostgreSQL e MySQL.
 
-Neste momento, estou a direcionar o meu aprendizado para engenharia de dados, sem deixar de desenvolver competências em TypeScript e aplicações web.
+Tenho também experiência em desenvolvimento web com Next.js, o que me permite entregar dados em aplicações funcionais e não apenas em tabelas.
 
-## Competências
-
-| Área | Competências e tecnologias |
-|---|---|
-| Engenharia de dados | Python, Pandas, SQL, PostgreSQL, pipelines ETL, integração com APIs REST |
-| Desenvolvimento web | TypeScript, JavaScript, Next.js, React, Tailwind CSS, HTML e CSS |
-| Ferramentas | Git, GitHub, Docker, Jupyter Notebook, Linux e VS Code |
-
-## Projetos selecionados
-
-### Wheater ETL Pipeline
-[Ver repositório](https://github.com/samuelafonsoDev/Wheater-ETL-Pipeline)
-
-Pipeline desenvolvido para recolher dados meteorológicos da API OpenWeather, transformá-los e armazená-los em PostgreSQL.
-
-- **Tecnologias:** Python, Pandas, API REST, SQLAlchemy, PostgreSQL, Docker e `uv`.
-- **Objetivo:** praticar um fluxo de extração, transformação e carga de dados, com preparação para análises posteriores.
-- **Nota:** a orquestração com Apache Airflow é uma possibilidade de evolução futura do projeto.
-
-### Plataforma Online de Curso de IA
-[Ver repositório](https://github.com/samuelafonsoDev/Plataforma-Online-Curso-IA)
-
-Aplicação web criada para praticar desenvolvimento de interfaces e avaliar código e prompts gerados com inteligência artificial.
-
-- **Tecnologias:** TypeScript, Next.js, Tailwind CSS e Material UI.
-- **Objetivo:** consolidar conhecimentos de desenvolvimento web num projeto prático.
-
-### Fundamentos de Engenharia de Dados — ETL
-[Ver repositório](https://github.com/samuelafonsoDev/Fundamentos-Eng-Dados-ETL)
-
-Projeto de estudo que trabalha dados CSV, limpeza e transformação com Pandas e carregamento em PostgreSQL.
-
-- **Tecnologias:** Python, Pandas, Jupyter Notebook e PostgreSQL.
-- **Objetivo:** praticar as etapas de ETL, incluindo tratamento de valores ausentes, padronização e remoção de duplicados.
-
-### Outros projetos
-
-- [Simulação Espacial](https://github.com/samuelafonsoDev/SimulacaoEspacial) — simulação desenvolvida em Python.
-- [Lumina Viagem](https://github.com/samuelafonsoDev/luminaViagen) — projeto web publicado no GitHub Pages.
-- [Curso de Python](https://github.com/samuelafonsoDev/curso_python) — exercícios e estudos de fundamentos de Python.
-
-## Foco atual
-
-- Aprofundar Python, SQL e modelagem de dados.
-- Melhorar a qualidade, os testes e a documentação dos projetos.
-- Tornar os pipelines reproduzíveis e mais confiáveis.
-- Continuar a praticar desenvolvimento web com TypeScript e Next.js.
-
-## Contacto
-
-Para conversar sobre projetos, colaboração ou oportunidades de aprendizado:
-
-- **LinkedIn:** [linkedin.com/in/samuelafonso99](https://www.linkedin.com/in/samuelafonso99/)
-- **E-mail:** [samuelafonso2026@gmail.com](mailto:samuelafonso2026@gmail.com)
+O meu objetivo é crescer de Engenharia de Dados para Machine Learning, construindo uma base sólida em dados (qualidade, modelação e automação) antes de avançar para modelos e MLOps.
 
 ---
 
-*Este perfil apresenta projetos de estudo e prática. As descrições distinguem funcionalidades implementadas de ideias para evolução futura.*
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,postgres,mysql&theme=dark" height="48" alt="Python, PostgreSQL, MySQL" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=databricks" height="48" alt="Databricks" />
+  <img src="https://skillicons.dev/icons?i=azure&theme=dark" height="48" alt="Azure" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,vscode,github,nextjs&theme=dark" height="48" alt="Docker, Linux, VS Code, GitHub, Next.js" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</p>

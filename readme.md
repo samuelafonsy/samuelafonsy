@@ -27,7 +27,12 @@ O meu objetivo é crescer de Engenharia de Dados para Machine Learning, construi
   <img src="https://skillicons.dev/icons?i=docker,linux,vscode,github,nextjs&theme=dark" height="48" alt="Docker, Linux, VS Code, GitHub, Next.js" />
 </p>
 <p align="center">
+
+<a href="https://www.linkedin.com/in/samuelafonsodev/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/samuelafonso_s/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</p>
+</a>
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+

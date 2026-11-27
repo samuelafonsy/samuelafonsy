@@ -23,7 +23,6 @@ O meu objetivo é crescer de Engenharia de Dados para Machine Learning, construi
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,postgres,mysql&theme=dark" height="48" alt="Python, PostgreSQL, MySQL" />
   <img src="https://go-skill-icons.vercel.app/api/icons?i=databricks" height="48" alt="Databricks" />
-  <img src="https://skillicons.dev/icons?i=azure&theme=dark" height="48" alt="Azure" />
   <img src="https://skillicons.dev/icons?i=docker,linux,vscode,github,nextjs&theme=dark" height="48" alt="Docker, Linux, VS Code, GitHub, Next.js" />
 </p>
 <p align="center">

@@ -2,7 +2,7 @@
 
 <h1><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="40" height="40" alt="Olá" align="absmiddle" /> Olá! Eu sou Samuel Afonso</h1>
 
-<h3>Engenheiro de Dados Júnior | Rumo a Machine Learning</h3>
+<h3>Engenheiro de Dados Júnior  & Software Developer| Rumo a Machine Learning</h3>
 
 
 </div>

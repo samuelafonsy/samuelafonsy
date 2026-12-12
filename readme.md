@@ -33,3 +33,11 @@ My goal is to grow from Data Engineering into Machine Learning. I'm building a s
   </a>
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </p>
+
+---
+
+<p align="center">
+  <a href="https://gitshine.com/stats/samuelafonsy">
+    <img src="https://gitshine.com/card/samuelafonsy" alt="samuelafonsy's GitHub stats" />
+  </a>
+</p>

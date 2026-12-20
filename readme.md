@@ -12,16 +12,14 @@
 
 I'm a junior Data Engineer focused on collecting, transforming, and storing data. I work with Python and SQL to build ETL pipelines, integrate REST APIs, and organize data in relational databases such as PostgreSQL and MySQL.
 
-I also have web development experience with Next.js, which allows me to deliver data through working applications, not just tables.
+I also have web development experience with Next.js and FastAPI, which allows me to deliver data through working applications and APIs, not just tables.
 
 My goal is to grow from Data Engineering into Machine Learning. I'm building a solid foundation in data (quality, modeling, and automation) before moving on to models and MLOps.
 
 ---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,postgres,mysql&theme=dark" height="48" alt="Python, JavaScript, PostgreSQL, MySQL" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=databricks" height="48" alt="Databricks" />
-  <img src="https://skillicons.dev/icons?i=docker,linux,vscode,github,nextjs&theme=dark" height="48" alt="Docker, Linux, VS Code, GitHub, Next.js" />
+  <img src="https://skillicons.dev/icons?i=py,js,nextjs,github,fastapi,mysql,postgres,vscode&theme=dark" height="48" alt="Python, JavaScript, Next.js, GitHub, FastAPI, MySQL, PostgreSQL, VS Code" />
 </p>
 
 <p align="center">
